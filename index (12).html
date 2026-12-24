@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI OPERATOR independently checks whether business automations achieved their intended outcomes.">
+  <title>AI OPERATOR — Verify the outcome</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07111f;--panel:#0d1b2d;--line:#1d3552;--text:#f4f7fb;--muted:#a9bbcf;--blue:#69aaff;--blue2:#2e78d0}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#102b4b 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{font-weight:800;letter-spacing:.16em;font-size:14px}.nav a{font-size:13px;text-decoration:none;color:var(--muted)}
+    .hero{padding:100px 0 76px;max-width:850px}.eyebrow{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero p{font-size:19px;color:var(--muted);max-width:690px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:13px 20px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}.primary{background:var(--blue);color:#061321}.secondary{border:1px solid var(--line);color:var(--text)}
+    section{padding:58px 0;border-top:1px solid #ffffff12}h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;margin:0 0 14px} .intro{color:var(--muted);max-width:720px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.card{background:linear-gradient(145deg,#10233a,#0a1728);border:1px solid var(--line);border-radius:12px;padding:20px}.card strong{display:block;font-size:15px;margin-bottom:8px}.card p{margin:0;color:var(--muted);font-size:14px}.example{margin-top:28px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}.example .status{color:var(--blue);font-size:12px;letter-spacing:.15em;font-weight:700}.example h3{margin:8px 0;font-size:22px}.example p{color:var(--muted);margin:0}.audience{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.audience div{padding:16px 18px;border:1px solid var(--line);border-radius:9px;color:var(--muted)}.price{font-size:34px;font-weight:800;letter-spacing:-.04em}.fine{font-size:12px;color:#8195ab;margin-top:18px}.footer{padding:30px 0 48px;color:#8195ab;font-size:12px}
+    @media(max-width:720px){.hero{padding:72px 0 58px}.grid{grid-template-columns:1fr 1fr}.audience{grid-template-columns:1fr}}@media(max-width:420px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <div class="brand">AI OPERATOR</div>
+    <a href="#how">HOW IT WORKS</a>
+  </header>
+  <main>
+    <div class="wrap">
+      <section class="hero" style="border:0">
+        <div class="eyebrow">OUTCOME VERIFICATION</div>
+        <h1>Your automation ran successfully.<br><span style="color:var(--blue)">Did it achieve the outcome?</span></h1>
+        <p>Execution success does not prove business success. AI OPERATOR evaluates the evidence you provide and checks whether the intended business result was achieved, missed, or remains uncertain.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://tourmaline-centaur-0c0899.netlify.app/">Explore the live demo</a>
+          <a class="btn secondary" href="#how">See what it checks</a>
+        </div>
+      </section>
+
+      <section id="problem">
+        <div class="eyebrow">THE GAP</div>
+        <h2>A successful run can still produce the wrong result.</h2>
+        <p class="intro">A lead-routing workflow may finish without a technical error while CRM records are missing, assigned to the wrong owner, or left without the required follow-up. Execution logs alone may not establish what happened on the business side.</p>
+        <div class="example">
+          <div class="status">ILLUSTRATIVE EXAMPLE</div>
+          <h3>Lead routing: workflow status SUCCESS</h3>
+          <p>Did every expected CRM record arrive? Was each lead assigned correctly? Was the required follow-up created? AI OPERATOR checks the supplied evidence instead of treating a successful run as proof of the outcome.</p>
+        </div>
+      </section>
+
+      <section id="how">
+        <div class="eyebrow">FOUR POSSIBLE VERDICTS</div>
+        <h2>Separate execution status from business outcome.</h2>
+        <p class="intro">AI OPERATOR evaluates the available evidence and reports one of four business-outcome classifications.</p>
+        <div class="grid">
+          <div class="card"><strong>ACHIEVED</strong><p>The available evidence supports the intended outcome.</p></div>
+          <div class="card"><strong>NOT ACHIEVED</strong><p>The evidence shows the intended outcome was missed.</p></div>
+          <div class="card"><strong>UNCONFIRMED</strong><p>There is not enough evidence to verify the result.</p></div>
+          <div class="card"><strong>INCONSISTENT</strong><p>The available evidence conflicts.</p></div>
+        </div>
+      </section>
+
+      <section id="built-for">
+        <div class="eyebrow">BUILT FOR</div>
+        <h2>Teams accountable for automation outcomes.</h2>
+        <div class="audience">
+          <div>Automation and AI agencies</div>
+          <div>CRM implementation teams</div>
+          <div>RevOps consultants</div>
+          <div>Teams maintaining client workflows</div>
+        </div>
+      </section>
+
+      <section id="demo">
+        <div class="eyebrow">SEE THE PRODUCT</div>
+        <h2>Explore the demonstration.</h2>
+        <p class="intro">Try the sample Lead Routing case and see how evidence is evaluated separately from technical execution status.</p>
+        <div class="actions"><a class="btn primary" href="https://tourmaline-centaur-0c0899.netlify.app/">Open AI OPERATOR demo</a></div>
+        <p class="fine">The demonstration uses sample data. Verification depends on the evidence provided. This page does not claim live integrations with your systems.</p>
+      </section>
+
+      <section id="pricing">
+        <div class="eyebrow">BETA</div>
+        <h2>Simple beta pricing.</h2>
+        <div class="price">€49 <span style="font-size:15px;color:var(--muted);font-weight:500">/ month</span></div>
+        <p class="fine">Pricing proposal. Contact us to discuss beta access. No payment or subscription is initiated from this page.</p>
+        <div class="actions"><a class="btn secondary" href="https://www.instagram.com/ai.operatorhq/">Contact AI OPERATOR</a></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">AI OPERATOR · Independent business-outcome verification · Sample demonstration data is illustrative.</footer>
+</body>
+</html>
